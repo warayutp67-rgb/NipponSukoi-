@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kyoto Heritage | Nippon Sukoi</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #C5A059;
+            --nippon-red: #BC002D;
+            --charcoal: #1A1A1A;
+            --ivory: #FDFBF7;
+        }
+
+        body { font-family: 'Prompt', sans-serif; background-color: var(--ivory); color: var(--charcoal); }
+        .serif { font-family: 'Playfair Display', serif; }
+
+        /* Navbar Custom */
+        .navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(197, 160, 89, 0.2); }
+        
+        /* Hero Section */
+        .kyoto-hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover; background-position: center;
+            height: 60vh; display: flex; align-items: center; justify-content: center;
+            color: white; text-align: center;
+        }
+
+        /* Card Decoration */
+        .luxury-card {
+            border: none; border-radius: 0; background: white; transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .luxury-card:hover { transform: translateY(-10px); }
+        .luxury-card img { height: 250px; object-fit: cover; border-radius: 0; }
+        
+        .card-category { 
+            color: var(--gold); 
+            font-size: 0.8rem; 
+            font-weight: 600; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+        }
+
+        /* Section Title */
+        .section-title::after {
+            content: ""; display: block; width: 60px; height: 2px;
+            background: var(--gold); margin: 15px auto;
+        }
+
+        /* ✨ ส่วนที่เพิ่มใหม่: Video Responsive Container */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* อัตราส่วน 16:9 */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            border: 10px solid white; /* เพิ่มขอบสีขาวให้ดูหรูเหมือน Map เดิม */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .btn-back {
+            color: var(--charcoal); text-decoration: none; font-weight: 600;
+            transition: 0.3s; display: inline-flex; align-items: center;
+        }
+        .btn-back:hover { color: var(--nippon-red); }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand serif fw-bold text-dark" href="index.html">
+                <span style="color: var(--nippon-red);">NIPPON</span> SUKOI
+            </a>
+            <div class="ms-auto">
+                <a href="index.html" class="btn-back">
+                    <i class="fas fa-chevron-left me-2"></i> กลับหน้าหลัก
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+
+        <section class="kyoto-hero">
+            <div class="container">
+                <h1 class="serif display-2 fw-bold mb-3">เกียวโต (Kyoto)</h1>
+                <p class="lead text-uppercase tracking-widest" style="letter-spacing: 3px;">จิตวิญญาณและวัฒนธรรมแห่งอาทิตย์อุทัย</p>
+            </div>
+        </section>
+
+        <section class="py-7 text-center container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="serif mb-4 section-title">มนต์เสน่ห์เมืองเก่า</h2>
+                    <p class="text-muted">เกียวโตคือเมืองที่เวลาดูเหมือนจะหยุดนิ่ง ที่นี่คือศูนย์กลางทางวัฒนธรรมของญี่ปุ่น เป็นที่ตั้งของวัดนับพันแห่ง ศาลเจ้าอันศักดิ์สิทธิ์ และย่านประวัติศาสตร์ที่ยังคงลมหายใจของอดีตไว้อย่างสมบูรณ์</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h3 class="serif fw-bold mb-5 text-center">สถานที่แนะนำระดับ Exclusive</h3>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&q=80&w=600" class="card-img-top" alt="Fushimi Inari">
+                            <div class="card-body p-4">
+                                <span class="card-category">Shrine</span>
+                                <h5 class="serif fw-bold mt-2">ศาลเจ้าฟุชิมิอินาริ</h5>
+                                <p class="small text-muted">เดินผ่านอุโมงค์เสาโทริอินับหมื่นต้น สัญลักษณ์แห่งความศรัทธาและความเจริญรุ่งเรือง</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=600" class="card-img-top" alt="Kinkakuji">
+                            <div class="card-body p-4">
+                                <span class="card-category">Zen Temple</span>
+                                <h5 class="serif fw-bold mt-2">วัดทอง (คินคะคุจิ)</h5>
+                                <p class="small text-muted">สถาปัตยกรรมสีทองอร่ามที่สะท้อนบนผิวน้ำ สวยงามโดดเด่นในทุกฤดูกาล</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://www.japankakkoii.com/wp-content/uploads/2019/10/review-Gion-Kyoto-1.jpg" class="card-img-top" alt="Gion">
+                            <div class="card-body p-4">
+                                <span class="card-category">District</span>
+                                <h5 class="serif fw-bold mt-2">ย่านกิอง (Gion)</h5>
+                                <p class="small text-muted">ย่านประวัติศาสตร์ที่คุณอาจได้พบเห็นเกอิชา (Geiko) เดินลัดเลาะผ่านโรงน้ำชาไม้แบบโบราณ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-7 bg-white">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h3 class="serif fw-bold section-title">สัมผัสบรรยากาศเกียวโต</h3>
+                    <p class="text-muted">ร่วมสำรวจความงดงามของอารยธรรมผ่านมุมมองวิดีโอ 4K</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="video-container">
+                           <iframe width="560" height="315" src="https://www.youtube.com/embed/3gX-umzVl9s?si=dmDvZn05PPLEz8As" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <h4 class="serif mb-4">NIPPON SUKOI</h4>
+            <p class="small opacity-50 mb-0">Project Developed by MR. Warayuto</p>
+            <p class="small opacity-50">Educational Project 2026</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

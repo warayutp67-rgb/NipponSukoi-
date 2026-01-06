@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hakone Escape | Nippon Sukoi</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --hakone-blue: #2C5F78; /* สีน้ำเงินเข้มของทะเลสาบอาชิ */
+            --nature-green: #556B2F; /* สีเขียวมะกอกของผืนป่า */
+            --nippon-red: #BC002D;
+            --charcoal: #333333;
+            --soft-cream: #FDFBF7;
+        }
+
+        body { font-family: 'Prompt', sans-serif; background-color: var(--soft-cream); color: var(--charcoal); }
+        .serif { font-family: 'Playfair Display', serif; }
+
+        /* Navbar */
+        .navbar { background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(44, 95, 120, 0.2); }
+        
+        /* Hero Section - รูปเสาโทริอิกลางน้ำ หรือเรือโจรสลัด */
+        .hakone-hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover; background-position: center;
+            height: 60vh; display: flex; align-items: center; justify-content: center;
+            color: white; text-align: center;
+        }
+
+        /* Card Decoration */
+        .luxury-card {
+            border: none; border-radius: 5px; background: white; transition: 0.4s;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        .luxury-card::before {
+            content: ""; position: absolute; top: 0; left: 0; width: 5px; height: 100%;
+            background: var(--hakone-blue); transition: 0.3s; opacity: 0;
+        }
+        .luxury-card:hover { transform: translateX(10px); }
+        .luxury-card:hover::before { opacity: 1; }
+        .luxury-card img { height: 240px; object-fit: cover; }
+        
+        .card-category { 
+            color: var(--hakone-blue); 
+            font-size: 0.8rem; 
+            font-weight: 600; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+        }
+
+        /* Section Title */
+        .section-title::after {
+            content: ""; display: block; width: 50px; height: 1px;
+            background: var(--charcoal); margin: 20px auto;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+            border-radius: 8px;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%; border: 0;
+        }
+
+        .btn-back {
+            color: var(--charcoal); text-decoration: none; font-weight: 600;
+            border: 1px solid var(--charcoal); padding: 8px 20px; border-radius: 50px;
+            transition: 0.3s;
+        }
+        .btn-back:hover { background: var(--hakone-blue); color: white; border-color: var(--hakone-blue); }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand serif fw-bold text-dark" href="index.html">
+                <span style="color: var(--nippon-red);">NIPPON</span> SUKOI
+            </a>
+            <div class="ms-auto">
+                <a href="index.html" class="btn-back">
+                    <i class="fas fa-arrow-left me-2"></i> Back
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+
+        <section class="hakone-hero">
+            <div class="container">
+                <h1 class="serif display-2 fw-bold mb-3">ฮาโกเนะ (Hakone)</h1>
+                <p class="lead text-uppercase tracking-widest" style="letter-spacing: 4px;">สุนทรียภาพแห่งการพักผ่อนและศิลปะกลางแจ้ง</p>
+            </div>
+        </section>
+
+        <section class="py-7 text-center container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="serif mb-4 section-title">ดินแดนแห่งภูเขาและไอหมอก</h2>
+                    <p class="text-muted">ฮาโกเนะตั้งอยู่ในอุทยานแห่งชาติฟูจิ-ฮาโกเนะ-อิซุ เป็นจุดหมายปลายทางยอดนิยมสำหรับการแช่ออนเซ็น ชมศิลปะระดับโลก และล่องเรือชมภูเขาไฟฟูจิที่สวยงามที่สุดแห่งหนึ่งใกล้กับโตเกียว</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h3 class="serif fw-bold mb-5 text-center">เส้นทางท่องเที่ยวในฮาโกเนะ</h3>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://www.dplusguide.com/wp-content/uploads/2018/07/Ashi_F2.jpg" class="card-img-top" alt="Lake Ashi">
+                            <div class="card-body p-4">
+                                <span class="card-category">Lake Cruise</span>
+                                <h5 class="serif fw-bold mt-2">ทะเลสาบอาชิ</h5>
+                                <p class="small text-muted">ล่องเรือโจรสลัดข้ามทะเลสาบที่เกิดจากระเบิดของภูเขาไฟ พร้อมชมวิวเสาโทริอิสีแดงกลางน้ำอันเป็นเอกลักษณ์</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://file-service.lnwtiao.com/f/s3/8d6bb474-59cb-4c1e-90cb-55dfbe23d5d3.jpg" class="card-img-top" alt="Owakudani">
+                            <div class="card-body p-4">
+                                <span class="card-category">Volcanic Valley</span>
+                                <h5 class="serif fw-bold mt-2">หุบเขาโอวาคุดานิ</h5>
+                                <p class="small text-muted">สัมผัสพลังงานจากใต้พิภพผ่านกำมะถันที่พวยพุ่ง และชิม "ไข่ดำ" ที่เชื่อว่ากินหนึ่งฟองจะอายุยืนขึ้น 7 ปี</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://i0.wp.com/flyingwhale.me/wp-content/uploads/2025/01/442443509_996471528496796_6924894357541435562_n.jpg?resize=695%2C695&ssl=1" class="card-img-top" alt="Open Air Museum">
+                            <div class="card-body p-4">
+                                <span class="card-category">Art & Culture</span>
+                                <h5 class="serif fw-bold mt-2">พิพิธภัณฑ์กลางแจ้งฮาโกเนะ</h5>
+                                <p class="small text-muted">พิพิธภัณฑ์ศิลปะกลางแจ้งแห่งแรกของญี่ปุ่น จัดแสดงประติมากรรมท่ามกลางทิวเขาและสวนที่สวยงาม</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-7 bg-white">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h3 class="serif fw-bold section-title">การเดินทางด้วย Hakone Ropeway</h3>
+                    <p class="text-muted">สัมผัสวิวมุมสูงที่น่าทึ่งจากกระเช้าลอยฟ้ามุ่งหน้าสู่ภูเขาไฟ</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="video-container">
+                           <iframe width="560" height="315" src="https://www.youtube.com/embed/K1BmX19R92w?si=jxSBj_qYkvM3BQLc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <h4 class="serif mb-4">NIPPON SUKOI</h4>
+            <p class="small opacity-50 mb-0">Project Developed by MR. Warayuto</p>
+            <p class="small opacity-50">Educational Project 2026</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

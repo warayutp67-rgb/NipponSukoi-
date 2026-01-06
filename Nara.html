@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nara Deer Park | Nippon Sukoi</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --nara-green: #2D5A27; /* สีเขียวเข้มของสวนและธรรมชาติ */
+            --wood-brown: #8B4513; /* สีน้ำตาลของกวางและวัดไม้ */
+            --nippon-red: #BC002D;
+            --charcoal: #1A1A1A;
+            --sage-bg: #F4F7F2;
+        }
+
+        body { font-family: 'Prompt', sans-serif; background-color: var(--sage-bg); color: var(--charcoal); }
+        .serif { font-family: 'Playfair Display', serif; }
+
+        /* Navbar Custom */
+        .navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(45, 90, 39, 0.2); }
+        
+        /* Hero Section - รูปสวนนาราที่มีกวางและบรรยากาศร่มรื่น */
+        .nara-hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://www.hashcorner.com/wp-content/uploads/2019/04/Todai-ji-nara-07.jpg');
+            background-size: cover; background-position: center;
+            height: 60vh; display: flex; align-items: center; justify-content: center;
+            color: white; text-align: center;
+        }
+
+        /* Card Decoration */
+        .luxury-card {
+            border: none; border-radius: 20px; background: white; transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .luxury-card:hover { transform: scale(1.03); box-shadow: 0 15px 40px rgba(45, 90, 39, 0.15); }
+        .luxury-card img { height: 260px; object-fit: cover; }
+        
+        .card-category { 
+            color: var(--nara-green); 
+            font-size: 0.8rem; 
+            font-weight: 600; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+        }
+
+        /* Section Title */
+        .section-title::after {
+            content: ""; display: block; width: 60px; height: 2px;
+            background: var(--nara-green); margin: 15px auto;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            border: 8px solid white;
+            border-radius: 15px;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%; border: 0;
+        }
+
+        .btn-back {
+            color: var(--charcoal); text-decoration: none; font-weight: 600;
+            transition: 0.3s; display: inline-flex; align-items: center;
+        }
+        .btn-back:hover { color: var(--nara-green); }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand serif fw-bold text-dark" href="index.html">
+                <span style="color: var(--nippon-red);">NIPPON</span> SUKOI
+            </a>
+            <div class="ms-auto">
+                <a href="index.html" class="btn-back">
+                    <i class="fas fa-chevron-left me-2"></i> กลับหน้าหลัก
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+
+        <section class="nara-hero">
+            <div class="container">
+                <h1 class="serif display-2 fw-bold mb-3">นารา (Nara)</h1>
+                <p class="lead text-uppercase tracking-widest" style="letter-spacing: 3px;">อารยธรรมโบราณและพงไพรแห่งเทพเจ้า</p>
+            </div>
+        </section>
+
+        <section class="py-7 text-center container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="serif mb-4 section-title">เมืองหลวงเก่าแห่งแรกของญี่ปุ่น</h2>
+                    <p class="text-muted">นาราเป็นเมืองที่รุ่มรวยไปด้วยมรดกโลกและตำนานโบราณ จุดเด่นคือการได้สัมผัสกวางนับพันตัวที่เดินอย่างอิสระ ซึ่งเชื่อกันว่าเป็นผู้นำสาส์นของเทพเจ้า ท่ามกลางบรรยากาศวัดไม้ที่ใหญ่ที่สุดในโลก</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h3 class="serif fw-bold mb-5 text-center">มรดกล้ำค่าแห่งนารา</h3>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://www.datocms-assets.com/101439/1701066107-nara.jpg?auto=format&fit=crop&h=600&w=968" class="card-img-top" alt="Nara Park">
+                            <div class="card-body p-4">
+                                <span class="card-category">Public Park</span>
+                                <h5 class="serif fw-bold mt-2">สวนนารา (Nara Park)</h5>
+                                <p class="small text-muted">บ้านของกวางกว่า 1,200 ตัว คุณสามารถซื้อ "เซมเบ้กวาง" เพื่อป้อนและทักทายเหล่ากวางที่แสนเป็นมิตร</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://www.expedia.co.th/stories/wp-content/uploads/2022/07/2.%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%82%E0%B8%97%E0%B9%84%E0%B8%94%E0%B8%88%E0%B8%B4-Todai-ji-1.jpg" class="card-img-top" alt="Todaiji Temple">
+                            <div class="card-body p-4">
+                                <span class="card-category">UNESCO Heritage</span>
+                                <h5 class="serif fw-bold mt-2">วัดโทไดจิ (Todai-ji)</h5>
+                                <p class="small text-muted">วิหารไม้ที่ใหญ่ที่สุดในโลก เป็นที่ประดิษฐานของหลวงพ่อโต (Daibutsu) อันศักดิ์สิทธิ์และน่าเกรงขาม</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://media.istockphoto.com/id/1217263703/th/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2/%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%8B%E0%B8%B8%E0%B8%81%E0%B8%B0%E0%B9%84%E0%B8%97%E0%B8%8A%E0%B8%B2%E0%B9%81%E0%B8%96%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%A1%E0%B9%84%E0%B8%9F%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%9A%E0%B8%99%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%94%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%A4%E0%B8%94%E0%B8%B9%E0%B9%83%E0%B8%9A%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%9C%E0%B8%A5%E0%B8%B4%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%84%E0%B8%99%E0%B8%88%E0%B9%8D%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%81.jpg?s=612x612&w=0&k=20&c=8y0ipykI3LZ5_SUyRN1PO1dv6NuV66W8mOvCVb7acHA=" class="card-img-top" alt="Kasuga Taisha">
+                            <div class="card-body p-4">
+                                <span class="card-category">Ancient Shrine</span>
+                                <h5 class="serif fw-bold mt-2">ศาลเจ้าคาสุกะ ไทชา</h5>
+                                <p class="small text-muted">โดดเด่นด้วยตะเกียงหินนับพันดวงที่ตั้งเรียงรายตามทางเดินในป่าทึบ ให้บรรยากาศลึกลับและสงบเยือกเย็น</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-7 bg-white">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h3 class="serif fw-bold section-title">มนต์เสน่ห์แห่งนารา</h3>
+                    <p class="text-muted">สัมผัสความน่ารักของเหล่ากวางและวิถีพุทธโบราณผ่านวิดีโอ 4K</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="video-container">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/ZYwqFGhr1Qc?si=1GxgYlBshM0keaar" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <h4 class="serif mb-4">NIPPON SUKOI</h4>
+            <p class="small opacity-50 mb-0">Project Developed by MR. Warayuto</p>
+            <p class="small opacity-50">Educational Project 2026</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nippon Sukoi | Japan Travel Experience</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold: #C5A059;
+            --dark-red: #8B0000;
+            --navy: #1A1A1A;
+            --soft-cream: #F9F7F2;
+        }
+
+        body { font-family: 'Prompt', sans-serif; background-color: var(--soft-cream); color: #333; scroll-behavior: smooth; }
+        .serif { font-family: 'Playfair Display', serif; }
+
+        /* Navbar Custom */
+        .navbar { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); transition: 0.3s; border-bottom: 1px solid rgba(197, 160, 89, 0.2); }
+        .nav-link { font-weight: 500; color: var(--navy) !important; margin: 0 10px; }
+        .nav-link:hover { color: var(--gold) !important; }
+
+        /* Luxury Header */
+        .page-header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover; background-position: center;
+            height: 50vh; display: flex; align-items: center; justify-content: center; color: white;
+            text-align: center; border-bottom: 5px solid var(--gold);
+        }
+
+        /* Luxury Card */
+        .luxury-card {
+            border: none; border-radius: 0; background: white; overflow: hidden;
+            transition: 0.5s ease; border-bottom: 3px solid transparent; height: 100%;
+        }
+        .luxury-card:hover { transform: translateY(-10px); border-bottom: 3px solid var(--gold); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        .luxury-card img { height: 220px; object-fit: cover; }
+
+        /* Profile Section */
+        .profile-section { padding: 80px 0; background: white; }
+        .profile-img-container {
+            position: relative; width: 280px; height: 350px; margin: 0 auto;
+            border: 2px solid var(--gold); padding: 10px; border-radius: 15px;
+        }
+        .profile-img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+        .exp-badge {
+            position: absolute; bottom: -20px; right: -20px;
+            background: var(--dark-red); color: white; padding: 15px; border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Footer */
+        footer { background: var(--navy); color: white; padding: 60px 0 20px; margin-top: 50px; }
+        .footer-line { border-color: rgba(255,255,255,0.1); }
+        
+        .section-padding { padding: 100px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand serif fw-bold fs-3" href="#"><span style="color: var(--dark-red);">NIPPON</span> SUKOI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small">
+                    <li class="nav-item"><a class="nav-link" href="#">หน้าหลัก</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">จุดหมายปลายทาง</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#student">ผู้พัฒนา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อจองทริป</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="serif display-3 mb-2">Exclusive Japan Discovery</h1>
+            <p class="lead text-uppercase tracking-widest" style="letter-spacing: 4px;">เปิดประสบการณ์การเดินทางที่เหนือระดับกว่าใคร</p>
+        </div>
+    </header>
+
+    <section id="destinations" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="serif display-5">เส้นทางที่คัดสรรมาเพื่อคุณ</h2>
+                <p class="text-muted">สัมผัส 8 สถานที่ยอดนิยมผ่านบริการระดับพรีเมียม</p>
+                <div style="width: 60px; height: 3px; background: var(--gold); margin: 20px auto;"></div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&q=80&w=600" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">01. Tokyo Modernity</h5>
+                            <p class="small text-muted">ห้างสรรพสินค้า Ginza และ Shibuya Sky ยามค่ำคืน</p>
+                            <a href="Tokyo.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=600" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">02. Kyoto Tradition</h5>
+                            <p class="small text-muted">ดื่มด่ำวัฒนธรรมดั้งเดิมและวัดทองอันล้ำค่า</p>
+                            <a href="kyoto.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้  →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://www.tripsavvy.com/thmb/jKC5dPxjCW2WM8f3IBb1NFunKQ8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/hokkaidocherryblossomsandsnow-3b22f562fa6f4589bd048e44681bb720.jpg" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">03. Hokkaido Snow</h5>
+                            <p class="small text-muted">สัมผัสปุยหิมะนุ่มที่ Niseko และอาหารทะเลสดใหม่</p>
+                            <a href="Hokkaido.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&q=80&w=600" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">04. Osaka Nightlife</h5>
+                            <p class="small text-muted">สีสันแห่ง Dotonbori และปราสาทโอซาก้าอันยิ่งใหญ่</p>
+                            <a href="Osaka.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://www.datocms-assets.com/101439/1700990756-mount-fuji.webp?auto=format&fit=max&w=1200" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">05. Majestic Fuji</h5>
+                            <p class="small text-muted">ชมภูเขาไฟฟูจิที่สวยที่สุดจากทะเลสาบ Kawaguchiko</p>
+                            <a href="Fuji.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://www.hashcorner.com/wp-content/uploads/2019/04/Todai-ji-nara-07.jpg" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">06. Nara Deer Park</h5>
+                            <p class="small text-muted">ทักทายกวางแสนรู้และไหว้พระใหญ่ที่วัด Todai-ji</p>
+                            <a href="Nara.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://cdn.cheapoguides.com/wp-content/uploads/sites/3/2015/03/shirakawago-gifu-japan-iStock-178421795-mantaphoto-770x466.jpg" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">07. Shirakawa-go</h5>
+                            <p class="small text-muted">หมู่บ้านมรดกโลกที่สวยงามดั่งเทพนิยาย</p>
+                            <a href="Shirakawa.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="luxury-card card">
+                        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&w=1920" class="card-img-top">
+                        <div class="card-body p-4">
+                            <h5 class="serif fw-bold">08. Hakone Onsen</h5>
+                            <p class="small text-muted">ล่องเรือโจรสลัดและผ่อนคลายในออนเซ็นส่วนตัว</p>
+                            <a href="Hakone.html" class="btn btn-link text-gold p-0 text-decoration-none">จองโปรแกรมนี้ →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="student" class="profile-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-center mb-5 mb-lg-0">
+                    <div class="profile-img-container">
+                        <img src="https://scontent.fbkk18-2.fna.fbcdn.net/v/t39.30808-6/460245335_1697420357779047_5660306448917579505_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=14zcgY_dE48Q7kNvwGfz1L8&_nc_oc=AdmUFUCmcUUmpIZRtrF3-TfllVGYSp7qy8R3lOObgU27RilKsMsnxhsrhjhWyfmdjZg&_nc_zt=23&_nc_ht=scontent.fbkk18-2.fna&_nc_gid=pF80O79yjShxMoHH-6DTCA&oh=00_AfoiOq8ic6n51lNNn96-FSgXJpwP97NrTAqPZ424pNZ2XA&oe=696295C5" class="profile-img">
+                        <div class="exp-badge">
+                            <h4 class="mb-0 fw-bold">WEB</h4>
+                            <small>DEVELOPER</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 ps-lg-5">
+                    <h6 class="text-gold text-uppercase fw-bold mb-3">About the Developer</h6>
+                    <h2 class="serif display-4 mb-4">Mr.Warayuto</h2>
+                    <div class="row mb-4">
+                        <div class="col-sm-6 mb-3">
+                            <h6 class="fw-bold"><i class="fas fa-user-graduate text-gold me-2"></i>Information</h6>
+                            <p class="text-muted">name: [Warsyut Phuengton]<br>StudentID: [67315435]<br>Faculty of Information Technology (คณะวิทยาศาสตร์ สาขาเทคโนโลยีสารสนเทศ)</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-dark rounded-0 px-4 py-2 me-3">Portfolio</a>
+                        <a href="#" class="text-dark me-3 align-self-center fs-4"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-dark text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="serif display-5">สำรองการเดินทาง</h2>
+                    <p class="opacity-75">ให้เราดูแลทริปญี่ปุ่นที่พิเศษที่สุดของคุณ</p>
+                </div>
+                <div class="col-lg-10">
+                    <div class="card p-4 p-md-5 rounded-0 border-0 shadow" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(10px);">
+                        <form id="bookingForm" class="row g-4">
+                            <div class="col-md-6">
+                                <label class="small text-uppercase text-gold">ชื่อผู้ติดต่อ</label>
+                                <input type="text" class="form-control bg-transparent text-white border-secondary rounded-0" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small text-uppercase text-gold">อีเมล / LINE ID</label>
+                                <input type="text" class="form-control bg-transparent text-white border-secondary rounded-0" required>
+                            </div>
+                            <div class="col-12 text-center mt-5">
+                                <button type="submit" class="btn btn-outline-light px-5 py-3 rounded-0 text-uppercase fw-bold">ส่งข้อมูลการจอง</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <h3 class="serif mb-4">NIPPON SUKOI</h3>
+            <p class="small opacity-50">โครงการเว็บแอปพลิเคชันเพื่อการศึกษา | พัฒนาโดยนิสิตจากมหาวิทยาลัยนเรศวรชั้นปีที่2 สาขา(IT)</p>
+            <div class="footer-line border-top my-4"></div>
+            <p class="small opacity-50 mb-0">© 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            window.addEventListener('scroll', function() {
+                const nav = document.querySelector('.navbar');
+                if (window.scrollY > 50) {
+                    nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+                    nav.style.padding = '10px 0';
+                } else {
+                    nav.style.boxShadow = 'none';
+                    nav.style.padding = '20px 0';
+                }
+            });
+
+            const form = document.getElementById('bookingForm');
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('ส่งข้อมูลสำเร็จ! เราจะติดต่อกลับโดยเร็วที่สุด');
+                form.reset();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Majestic Fuji | Nippon Sukoi</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --fuji-blue: #4A90E2; /* สีฟ้าครามของท้องฟ้าและทะเลสาบ */
+            --nippon-red: #BC002D;
+            --charcoal: #1A1A1A;
+            --mist-white: #F9FBFF;
+        }
+
+        body { font-family: 'Prompt', sans-serif; background-color: var(--mist-white); color: var(--charcoal); }
+        .serif { font-family: 'Playfair Display', serif; }
+
+        /* Navbar Custom */
+        .navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(74, 144, 226, 0.2); }
+        
+        /* Hero Section - รูปภูเขาไฟฟูจิแบบพาโนรามา */
+        .fuji-hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        url('https://www.datocms-assets.com/101439/1700990756-mount-fuji.webp?auto=format&fit=max&w=1200');
+            background-size: cover; background-position: center;
+            height: 65vh; display: flex; align-items: center; justify-content: center;
+            color: white; text-align: center;
+        }
+
+        /* Card Decoration */
+        .luxury-card {
+            border: none; border-radius: 0; background: white; transition: 0.5s;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            border-bottom: 4px solid transparent;
+        }
+        .luxury-card:hover { transform: translateY(-10px); border-bottom: 4px solid var(--fuji-blue); }
+        .luxury-card img { height: 280px; object-fit: cover; }
+        
+        .card-category { 
+            color: var(--fuji-blue); 
+            font-size: 0.8rem; 
+            font-weight: 600; 
+            text-transform: uppercase; 
+            letter-spacing: 3px; 
+        }
+
+        /* Section Title */
+        .section-title::after {
+            content: ""; display: block; width: 80px; height: 2px;
+            background: var(--fuji-blue); margin: 15px auto;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+            border-radius: 4px;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%; border: 0;
+        }
+
+        .btn-back {
+            color: var(--charcoal); text-decoration: none; font-weight: 600;
+            transition: 0.3s; display: inline-flex; align-items: center;
+        }
+        .btn-back:hover { color: var(--fuji-blue); }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand serif fw-bold text-dark" href="index.html">
+                <span style="color: var(--nippon-red);">NIPPON</span> SUKOI
+            </a>
+            <div class="ms-auto">
+                <a href="index.html" class="btn-back">
+                    <i class="fas fa-chevron-left me-2"></i> กลับหน้าหลัก
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+
+        <section class="fuji-hero">
+            <div class="container">
+                <h1 class="serif display-1 fw-bold mb-3">Mount Fuji</h1>
+                <p class="lead text-uppercase tracking-widest" style="letter-spacing: 5px;">สัญลักษณ์นิรันดร์กาลแห่งแดนอาทิตย์อุทัย</p>
+            </div>
+        </section>
+
+        <section class="py-7 text-center container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="serif mb-4 section-title">ความงามที่สะกดทุกสายตา</h2>
+                    <p class="text-muted">ภูเขาไฟฟูจิไม่ได้เป็นเพียงยอดเขาที่สูงที่สุดในญี่ปุ่น แต่ยังเป็นมรดกโลกทางวัฒนธรรมที่สร้างแรงบันดาลใจให้กับศิลปินและผู้มาเยือนจากทั่วทุกมุมโลกมานานหลายศตวรรษ สัมผัสความสงบเงียบและความยิ่งใหญ่ในจุดชมวิวที่สวยที่สุด</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h3 class="serif fw-bold mb-5 text-center">จุดชมวิวระดับพรีเมียม</h3>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://img.activityjapan.com/wi/kawaguchiko-recommended-route_thumb.jpg" class="card-img-top" alt="Lake Kawaguchiko">
+                            <div class="card-body p-4">
+                                <span class="card-category">Lake View</span>
+                                <h5 class="serif fw-bold mt-2">ทะเลสาบคาวากุจิโกะ</h5>
+                                <p class="small text-muted">จุดชมความงามยอดนิยมที่สามารถมองเห็นฟูจิสะท้อนเงาบนผิวน้ำได้อย่างชัดเจนและงดงามที่สุด</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://ik.imagekit.io/tvlk/blog/2024/11/chureito-pagoda-japan-1024x683.jpg?tr=q-70,c-at_max,w-1000,h-600" class="card-img-top" alt="Chureito Pagoda">
+                            <div class="card-body p-4">
+                                <span class="card-category">Iconic Spot</span>
+                                <h5 class="serif fw-bold mt-2">เจดีย์แดงชูเรโตะ</h5>
+                                <p class="small text-muted">มุมถ่ายรูปมหาชนที่รวมเอกลักษณ์ความเป็นญี่ปุ่นไว้ในเฟรมเดียว ทั้งเจดีย์ห้าชั้นและฟูจิซัง</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="luxury-card card h-100">
+                            <img src="https://www.wonderfulpackage.com/uploads/moxie/Article/japan/oshino-hakkai/oshino-hakkai-cover.jpg" class="card-img-top" alt="Oshino Hakkai">
+                            <div class="card-body p-4">
+                                <span class="card-category">Nature Village</span>
+                                <h5 class="serif fw-bold mt-2">หมู่บ้านโอชิโนะ ฮักไก</h5>
+                                <p class="small text-muted">หมู่บ้านน้ำใสที่เกิดจากการละลายของหิมะบนยอดเขาฟูจิ กรองผ่านชั้นหินลาวาจนสะอาดบริสุทธิ์</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-7 bg-white">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h3 class="serif fw-bold section-title">ทัศนียภาพผ่านเลนส์</h3>
+                    <p class="text-muted">ร่วมเดินทางสู่ยอดเขาศักดิ์สิทธิ์ผ่านวิดีโอระดับความคมชัดสูง</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="video-container">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/n_PxJ2PyecI?si=U8dZOFlmfNPFkCRr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <h4 class="serif mb-4">NIPPON SUKOI</h4>
+            <p class="small opacity-50 mb-0">Project Developed by MR. Warayuto</p>
+            <p class="small opacity-50">Educational Project 2026</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
